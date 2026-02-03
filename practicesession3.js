@@ -6,3 +6,7 @@ const status = prompt('Masukkan status Anda (pelajar/pekerja): ');
 
 const tanggalLahir = prompt('Masukkan tanggal lahir Anda (YYYY-MM-DD): ');
 
+const umurPensiun = 65;
+
+let lamaSampaiPensiun = umurPensiun - parseInt(umur);
+console.log(lamaSampaiPensiun)
